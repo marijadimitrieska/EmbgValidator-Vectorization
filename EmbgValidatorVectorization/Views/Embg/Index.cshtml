@@ -1,0 +1,47 @@
+﻿@model EmbgValidatorVectorization.Models.EmbgRequest
+
+<h2>EMBG Validator</h2>
+
+<label for="embg">Enter EMBG: </label>
+<input type="text" class="embg" id="embg" />
+<br />
+
+<button onclick="validateEmbg()">Submit</button>
+
+<p id="result"></p>
+
+<script>
+    async function validateEmbg(){
+        const embgInput = document.querySelector('.embg').value.trim();
+
+        if(!embgInput){
+            alert('Please enter an EMBG');
+            return;
+        }
+
+        try
+        {
+            const response = await fetch('/api/embg/validate',{
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json' 
+                },
+                body: JSON.stringify({ embg: embgInput })
+            });
+
+            if(!response.ok){
+                throw new Error('Network response was not ok');
+            }
+
+            const result = await response.json();
+
+            const resultText = result.isValid ? 'Valid EMBG' : 'Invalid EMBG';
+            const resultColor = result.isValid ? 'green' : 'red';
+            document.getElementById('result').textContent = resultText;
+            document.getElementById('result').style.color = resultColor;
+        } catch(error){
+            console.error('Error validating EMBG:', error);
+            alert('An error occurred while validating the EMBG');
+        }
+    }
+</script>

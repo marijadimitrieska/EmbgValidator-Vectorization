@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\views\\ollama\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:views\\ollama\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\startupvectorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\startupvectorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\qdrantvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\qdrantvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\knowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\knowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\iknowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\iknowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\services\\embgvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:services\\embgvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\ollamaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\ollamaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\ollamachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\ollamachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\knowledgedocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\knowledgedocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\embgrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\embgrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\embgchunkvector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\embgchunkvector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\embeddingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\embeddingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|c:\\marijaprojects\\embgvalidatorvectorization\\embgvalidatorvectorization\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC421173-E000-9A9E-ED6E-A4405D67D166}|EmbgValidatorVectorization.csproj|solutionrelative:models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Views\\Ollama\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ollama\\Index.cshtml",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Views\\Ollama\\Index.cshtml",
+              "RelativeToolTip": "Views\\Ollama\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T15:23:23.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OllamaController.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Controllers\\OllamaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OllamaController.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Controllers\\OllamaController.cs",
+              "RelativeToolTip": "Controllers\\OllamaController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:21:52.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:20:54.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StartupVectorizationService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\StartupVectorizationService.cs",
+              "RelativeDocumentMoniker": "Services\\StartupVectorizationService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\StartupVectorizationService.cs",
+              "RelativeToolTip": "Services\\StartupVectorizationService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:19:52.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QdrantVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\QdrantVectorStoreService.cs",
+              "RelativeDocumentMoniker": "Services\\QdrantVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\QdrantVectorStoreService.cs",
+              "RelativeToolTip": "Services\\QdrantVectorStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:18:10.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OllamaService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\OllamaService.cs",
+              "RelativeDocumentMoniker": "Services\\OllamaService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\OllamaService.cs",
+              "RelativeToolTip": "Services\\OllamaService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:17:34.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KnowledgeBaseService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\KnowledgeBaseService.cs",
+              "RelativeDocumentMoniker": "Services\\KnowledgeBaseService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\KnowledgeBaseService.cs",
+              "RelativeToolTip": "Services\\KnowledgeBaseService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:16:32.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IVectorStoreService.cs",
+              "RelativeDocumentMoniker": "Services\\IVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IVectorStoreService.cs",
+              "RelativeToolTip": "Services\\IVectorStoreService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAwAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:16:05.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IOllamaService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IOllamaService.cs",
+              "RelativeDocumentMoniker": "Services\\IOllamaService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IOllamaService.cs",
+              "RelativeToolTip": "Services\\IOllamaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:15:39.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IKnowledgeBaseService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IKnowledgeBaseService.cs",
+              "RelativeDocumentMoniker": "Services\\IKnowledgeBaseService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\IKnowledgeBaseService.cs",
+              "RelativeToolTip": "Services\\IKnowledgeBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:14:50.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmbgValidatorService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\EmbgValidatorService.cs",
+              "RelativeDocumentMoniker": "Services\\EmbgValidatorService.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Services\\EmbgValidatorService.cs",
+              "RelativeToolTip": "Services\\EmbgValidatorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:14:46.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T15:14:17.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OllamaResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\OllamaResponse.cs",
+              "RelativeDocumentMoniker": "Models\\OllamaResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\OllamaResponse.cs",
+              "RelativeToolTip": "Models\\OllamaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:13:56.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OllamaChat.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\OllamaChat.cs",
+              "RelativeDocumentMoniker": "Models\\OllamaChat.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\OllamaChat.cs",
+              "RelativeToolTip": "Models\\OllamaChat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:12:57.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KnowledgeDocument.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\KnowledgeDocument.cs",
+              "RelativeDocumentMoniker": "Models\\KnowledgeDocument.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\KnowledgeDocument.cs",
+              "RelativeToolTip": "Models\\KnowledgeDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:12:31.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:12:30.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmbgRequest.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbgRequest.cs",
+              "RelativeDocumentMoniker": "Models\\EmbgRequest.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbgRequest.cs",
+              "RelativeToolTip": "Models\\EmbgRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:12:12.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmbgChunkVector.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbgChunkVector.cs",
+              "RelativeDocumentMoniker": "Models\\EmbgChunkVector.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbgChunkVector.cs",
+              "RelativeToolTip": "Models\\EmbgChunkVector.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:08:11.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmbeddingResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbeddingResponse.cs",
+              "RelativeDocumentMoniker": "Models\\EmbeddingResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\EmbeddingResponse.cs",
+              "RelativeToolTip": "Models\\EmbeddingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:07:50.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Models\\ChatMessage.cs",
+              "ToolTip": "C:\\marijaProjects\\EmbgValidatorVectorization\\EmbgValidatorVectorization\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:07:16.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
